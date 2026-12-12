@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.1",
+  "updated_at": "2026-12-12",
+  "byok_only": true,
+  "ecosystems": [
+    {
+      "name": "Groq",
+      "url": "https://console.groq.com/docs/rate-limits",
+      "access": "Self-Serve",
+      "gate": "Cardless $0.00",
+      "offer": "Rate-limited cardless developer LPU inference tier governed by per-minute and daily RPM/RPD caps.",
+      "privacy": "Zero-Training API (By Default)",
+      "guardrail": "Shield: Auto-rotates to your next BYOK provider on HTTP 429 rate-limit cooldown.",
+      "verified": "2026-12-12",
+      "tags": ["cardless_api", "zero_training", "self_serve"]
+    },
+    {
+      "name": "NVIDIA NIM",
+      "url": "https://build.nvidia.com/",
+      "access": "Self-Serve",
+      "gate": "Cardless $0.00",
+      "offer": "Cardless developer trial endpoints & free API allowances for Nemotron and open-weight models.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Shield: Trial developer quota enforces hard limits without paid card overage.",
+      "verified": "2026-12-12",
+      "tags": ["cardless_api", "zero_training", "self_serve"]
+    },
+    {
+      "name": "OVHcloud AI Endpoints",
+      "url": "https://endpoints.ai.cloud.ovh.net/",
+      "access": "Self-Serve",
+      "gate": "Keyless / Token $0.00",
+      "offer": "EU-hosted anonymous trial (~2 RPM per IP) plus free API token tier for open-weight models.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Shield: Keep burst traffic within ~2 RPM/IP on anonymous tier or supply your own token.",
+      "verified": "2026-12-12",
+      "tags": ["cardless_api", "zero_training", "self_serve"]
+    },
+    {
+      "name": "Cloudflare Workers AI",
+      "url": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "access": "Self-Serve",
+      "gate": "Free Daily Quota",
+      "offer": "10,000 free Neurons per day on Cloudflare Workers AI for open-weight text and embedding models.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Shield: Free plan blocks usage above 10,000 Neurons/day unless Workers Paid is enabled.",
+      "verified": "2026-12-12",
+      "tags": ["cardless_api", "zero_training", "billing_shield", "self_serve"]
+    },
+    {
+      "name": "OpenRouter (:free)",
+      "url": "https://openrouter.ai/docs/api-reference/limits",
+      "access": "Self-Serve",
+      "gate": "Cardless $0.00",
+      "offer": "Aggregated :free model variants governed by RPM and daily free-request limits.",
+      "privacy": "Aggregator Free Tier (Check Upstream ZDR)",
+      "guardrail": "Shield: Strict :free model-ID whitelist blocks accidental routing to paid endpoints.",
+      "verified": "2026-12-12",
+      "tags": ["cardless_api", "billing_shield", "self_serve"]
+    },
+    {
+      "name": "Google AI Studio (Gemini)",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "access": "Self-Serve",
+      "gate": "Cardless $0.00",
+      "offer": "Cardless Gemini API free tier with rate-limited flash and pro developer quotas.",
+      "privacy": "Logs Prompts on Free Tier",
+      "guardrail": "Trap: Unpaid AI Studio inputs may be used for product improvement; cf-private excludes free tier.",
+      "verified": "2026-12-12",
+      "tags": ["cardless_api", "billing_shield", "self_serve"]
+    },
+    {
+      "name": "Google for Startups Cloud",
+      "url": "https://cloud.google.com/startup",
+      "access": "Apply / Grant",
+      "gate": "Application Required",
+      "offer": "Up to $2,000 Start credits (or $100k+ AI track) for eligible domain-verified startups on GCP & GKE.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Trap: Disable 3rd-party Model Garden MaaS APIs that bill outside startup credits.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "zero_training", "billing_shield"]
+    },
+    {
+      "name": "Microsoft Azure Free / Startups",
+      "url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account",
+      "access": "Self-Serve / Apply",
+      "gate": "Card Check + Cap",
+      "offer": "$200 30-day Free Account (spendingLimit=On) plus separate Founders Hub startup application track.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Trap: Never switch off Free/Startups spendingLimit to PAYG; keep Azure ML min_instances=0.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "zero_training", "billing_shield", "self_serve"]
+    },
+    {
+      "name": "Modal Starter + Builders",
+      "url": "https://modal.com/pricing",
+      "access": "Self-Serve / Apply",
+      "gate": "Card Check + $30/mo",
+      "offer": "$30/month Starter serverless GPU credits plus separate $750 Modal for Builders grant application.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Shield: Enforce a $3.00 safety floor and run ephemeral zero-volume jobs to avoid storage burn.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "zero_training", "billing_shield", "self_serve"]
+    },
+    {
+      "name": "Kaggle Notebooks (GPU & TPU)",
+      "url": "https://www.kaggle.com/docs/notebooks",
+      "access": "Self-Serve",
+      "gate": "Phone-Verified $0.00",
+      "offer": "Rolling weekly ~30h GPU (T4 x2) and ~20h TPU notebook quotas for verified Kaggle accounts.",
+      "privacy": "Private Datasets",
+      "guardrail": "Shield: Front-load weekly quota early before end-of-week global queue congestion.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "billing_shield", "self_serve"]
+    },
+    {
+      "name": "Hugging Face ZeroGPU",
+      "url": "https://huggingface.co/docs/hub/spaces-zerogpu",
+      "access": "Self-Serve",
+      "gate": "Account Age Gate",
+      "offer": "Dynamic shared GPU burst inference (~5 min/day free quota on verified accounts >= 30 days old).",
+      "privacy": "Public Space Tier",
+      "guardrail": "Shield: Designed for public Gradio evaluation Spaces without requiring a paid PRO upgrade.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "self_serve"]
+    },
+    {
+      "name": "CloudRift AI Grant",
+      "url": "https://www.cloudrift.ai/ai-grant",
+      "access": "Apply / Grant",
+      "gate": "Application (~2w)",
+      "offer": "$100-$1,000 GPU credits (RTX 4090/5090, L40S, MI350X) for indie builders and open-source teams.",
+      "privacy": "Dedicated Container",
+      "guardrail": "Shield: Verify zero idle volume charges and hard credit stop before spinning up pods.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "billing_shield"]
+    },
+    {
+      "name": "Lambda Research Grant",
+      "url": "https://lambda.ai/research",
+      "access": "Apply / Grant",
+      "gate": "Application Required",
+      "offer": "Cloud H100/A100 GPU research credits for academic, independent ML, and open-benchmark teams.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Shield: Tear down persistent instances and snapshots promptly when evaluation batches finish.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "zero_training"]
+    },
+    {
+      "name": "AMD AI Developer Cloud",
+      "url": "https://www.amd.com/en/developer/resources/cloud-access/amd-developer-cloud.html",
+      "access": "Apply / Grant",
+      "gate": "Application Required",
+      "offer": "Cloud Instinct MI300X ROCm GPU credits through the AMD AI Developer Program.",
+      "privacy": "Zero-Training API",
+      "guardrail": "Shield: Dedicated ROCm sandbox for non-CUDA multi-cloud workload portability.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant", "zero_training"]
+    },
+    {
+      "name": "Akash Network Grants",
+      "url": "https://akash.network/",
+      "access": "Apply / Grant",
+      "gate": "Ecosystem Grant",
+      "offer": "Non-dilutive ecosystem grants supporting decentralized cloud tooling and orchestrator integrations.",
+      "privacy": "Decentralized",
+      "guardrail": "Shield: Audit provider leases and escrow limits before automating deployment workflows.",
+      "verified": "2026-12-12",
+      "tags": ["gpu_grant"]
+    },
+    {
+      "name": "AI Horde Community Mesh",
+      "url": "https://aihorde.net/",
+      "access": "Self-Serve",
+      "gate": "Earned Kudos / Free",
+      "offer": "Volunteer distributed GPU cluster for async open-weight text generation and image interrogation.",
+      "privacy": "Community Workers (Synthetic Only)",
+      "guardrail": "Trap: Excluded from cf-private & auto-skipped above 12k chars (4096 ctx cap).",
+      "verified": "2026-12-12",
+      "tags": ["cardless_api", "billing_shield", "self_serve"]
+    }
+  ]
+}

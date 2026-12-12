@@ -1,0 +1,15 @@
+{
+  "cash_spent_usd": 0.0,
+  "completed_at_utc": "2026-12-12T10:00:00.412000+00:00",
+  "completion_sha256": "f4e7f56c60d2d9f3c29c9b2e8096307ed7e53878e169b559b99024b33e647d83",
+  "elapsed_ms": 412,
+  "json_schema_verified": true,
+  "payload_logged": false,
+  "privacy_tier": "zero_training_api",
+  "prompt_sha256": "c3014f7ab994cd09013f3d504c19607091081f24b3d896086099ab50718ac0e6",
+  "provider": "groq",
+  "receipt_id": "cfr-sample000001",
+  "receipt_sha256": "1943ab0e6ffea98809a74df530cb7e98cfaf947f40f94296ab1071a14f87d4f6",
+  "started_at_utc": "2026-12-12T10:00:00+00:00",
+  "upstream_model": "openai/gpt-oss-120b"
+}
